@@ -4,6 +4,6 @@ class Voiture:
         self.modele=modele
         self.marque=marque
 
-    def demarrer():
+    def demarrer(self):
         print("la voiture demarre vroum")    
         
